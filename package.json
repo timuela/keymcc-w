@@ -1,0 +1,15 @@
+{
+  "name": "wiseeye-nodeapp",
+  "version": "1.0.0",
+  "description": "Node.js web front‑end for WiseEye key generation",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}

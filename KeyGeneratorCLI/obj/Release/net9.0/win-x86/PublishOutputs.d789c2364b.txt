@@ -1,0 +1,3 @@
+D:\github\ReverseEngineering\WiseEyeKeygen\NodeApp\keygen-dist\KeyGeneratorCLI.pdb
+D:\github\ReverseEngineering\WiseEyeKeygen\NodeApp\keygen-dist\WiseEyeKeygen.pdb
+D:\github\ReverseEngineering\WiseEyeKeygen\NodeApp\keygen-dist\KeyGeneratorCLI.exe
