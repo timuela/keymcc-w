@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>WiseEye Key Generator</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
@@ -14,9 +15,9 @@
     </div>
     
     <div class="input-group">
-      <input id="sn" placeholder="Enter Serial Number" autocomplete="off" />
+      <input id="sn" placeholder="Nhập số Serial (SN)" autocomplete="off" />
       <button id="gen">
-        <span class="btn-text">Generate Key</span>
+        <span class="btn-text">Lấy mã kích hoạt</span>
         <span class="btn-glow"></span>
       </button>
     </div>
@@ -29,9 +30,6 @@
     <!-- The Terminal Output (Hidden until generation starts) -->
     <div id="terminal-wrapper" class="hidden">
       <div class="terminal-header">
-        <span class="dot red"></span>
-        <span class="dot yellow"></span>
-        <span class="dot green"></span>
         <span class="terminal-title">wine-server-logs</span>
       </div>
       <div id="terminal-body" class="terminal-body">

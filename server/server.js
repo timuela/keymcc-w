@@ -44,6 +44,9 @@ cat /tmp/key.txt
         break;
       }
     }
+    if (key.startsWith('Error:')) {
+      return res.status(400).json({ error: key.replace('Error:', '').trim() });
+    }
     res.json({ key });
   });
 });

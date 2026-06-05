@@ -7,15 +7,15 @@ const terminalContent = document.getElementById('terminal-content');
 const terminalBody = document.getElementById('terminal-body');
 
 const FAKE_LOGS = [
-  "> Booting Wine environment in /wine prefix...",
-  "> Connecting to Xvfb virtual display :99...",
-  "> Registering ActiveX control: zkemkeeper.dll...",
-  "> Loading dependencies: commpro.dll, plcommpro.dll...",
-  "> Initializing WiseEyeExtDevice.wseClass COM interface...",
-  "> Parsing Serial Number: {SN}",
-  "> Reversing SN and computing base checksum s1...",
-  "> Passing execution to COM interface...",
-  "> Awaiting DLL response..."
+  "> Đang khởi động môi trường Wine trong /wine...",
+  "> Đang kết nối tới màn hình ảo Xvfb :99...",
+  "> Đang đăng ký thành phần ActiveX: zkemkeeper.dll...",
+  "> Đang tải các thư viện phụ thuộc: commpro.dll, plcommpro.dll...",
+  "> Đang khởi tạo giao diện COM WiseEyeExtDevice.wseClass...",
+  "> Đang phân tích số Serial: {SN}",
+  "> Đang đảo ngược SN và tính toán tổng kiểm s1...",
+  "> Đang chuyển quyền thực thi cho giao diện COM...",
+  "> Đang chờ phản hồi từ DLL..."
 ];
 
 let logInterval;
@@ -52,7 +52,7 @@ genBtn.addEventListener('click', async () => {
   const sn = snInput.value.trim();
   if (!sn) {
     resultContainer.classList.remove('hidden');
-    resultEl.textContent = '❌ Provide a serial number';
+    resultEl.textContent = '❌ Vui lòng nhập số Serial';
     return;
   }
 
@@ -69,17 +69,24 @@ genBtn.addEventListener('click', async () => {
     // We want the logs to finish even if the network is fast, for the aesthetic
     await simulationPromise; 
     
+    if (data.error && data.error === "Failed to capture the required strings for key calculation.") {
+      data.error = "Không thể trích xuất chuỗi yêu cầu để tính toán mã.";
+    }
+
     if (resp.ok) {
-      appendLog(`> SUCCESS: Key generated -> ${data.key}`, 'success');
+      resultContainer.classList.remove('error');
+      appendLog(`> THÀNH CÔNG: Đã tạo mã -> ${data.key}`, 'success');
       resultEl.textContent = `🔑 ${data.key}`;
     } else {
-      appendLog(`> ERROR: ${data.error}`, 'error');
+      resultContainer.classList.add('error');
+      appendLog(`> LỖI: ${data.error}`, 'error');
       resultEl.textContent = `❌ ${data.error}`;
     }
   } catch (e) {
     clearInterval(logInterval);
-    appendLog('> ERROR: Server unreachable', 'error');
-    resultEl.textContent = '❌ Server unreachable';
+    resultContainer.classList.add('error');
+    appendLog('> LỖI: Không thể kết nối tới máy chủ', 'error');
+    resultEl.textContent = '❌ Không thể kết nối tới máy chủ';
   } finally {
     resultContainer.classList.remove('hidden');
     genBtn.disabled = false;

@@ -13,6 +13,8 @@
 
 body {
   margin: 0; 
+  padding: 1rem;
+  box-sizing: border-box;
   min-height: 100vh;
   display: flex; 
   align-items: center; 
@@ -29,7 +31,9 @@ body {
   border: 1px solid rgba(255, 255, 255, 0.05);
   border-radius: 16px; 
   padding: 2.5rem; 
-  width: 380px;
+  width: 100%;
+  max-width: 380px;
+  box-sizing: border-box;
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255,255,255,0.1);
   display: flex;
   flex-direction: column;
@@ -63,7 +67,7 @@ h1 {
   font-weight: 600;
   letter-spacing: -0.5px;
   background: linear-gradient(180deg, #fff, #a3a3c2);
-  -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
@@ -142,6 +146,14 @@ button:active {
   text-align: center;
   box-shadow: 0 0 20px rgba(74, 222, 128, 0.15);
   animation: popIn 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#result-container.error {
+  background: rgba(255, 95, 86, 0.1);
+  border-color: rgba(255, 95, 86, 0.3);
+  box-shadow: 0 0 20px rgba(255, 95, 86, 0.15);
 }
 
 #result {
@@ -150,7 +162,14 @@ button:active {
   font-size: 1.1rem;
   color: var(--term-highlight);
   font-weight: 700;
-  word-break: break-all;
+  white-space: normal;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  width: 100%;
+}
+
+#result-container.error #result {
+  color: #ff5f56;
 }
 
 @keyframes popIn {
