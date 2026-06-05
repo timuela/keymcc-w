@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("KeyGeneratorCLI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+778cdcd77baa7ea0f79201ae2844ae84d7531f24")]
 [assembly: System.Reflection.AssemblyProductAttribute("KeyGeneratorCLI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("KeyGeneratorCLI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\github\\ReverseEngineering\\NodeApp\\KeyGeneratorCLI\\KeyGeneratorCLI.csproj",
+      "projectUniqueName": "D:\\github\\ReverseEngineering\\keymcc-w\\KeyGeneratorCLI\\KeyGeneratorCLI.csproj",
       "projectName": "KeyGeneratorCLI",
-      "projectPath": "D:\\github\\ReverseEngineering\\NodeApp\\KeyGeneratorCLI\\KeyGeneratorCLI.csproj",
+      "projectPath": "D:\\github\\ReverseEngineering\\keymcc-w\\KeyGeneratorCLI\\KeyGeneratorCLI.csproj",
       "packagesPath": "C:\\Users\\Timuela\\.nuget\\packages\\",
-      "outputPath": "D:\\github\\ReverseEngineering\\NodeApp\\KeyGeneratorCLI\\obj\\",
+      "outputPath": "D:\\github\\ReverseEngineering\\keymcc-w\\KeyGeneratorCLI\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
