@@ -248,6 +248,10 @@ button:active {
   color: #ff5f56;
 }
 
+.log-line.warning {
+  color: #ffbd2e;
+}
+
 @keyframes fadeIn {
   from { opacity: 0; transform: translateX(-5px); }
   to { opacity: 1; transform: translateX(0); }

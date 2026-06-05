@@ -52,6 +52,7 @@ genBtn.addEventListener('click', async () => {
   const sn = snInput.value.trim();
   if (!sn) {
     resultContainer.classList.remove('hidden');
+    resultContainer.classList.add('error');
     resultEl.textContent = '❌ Vui lòng nhập số Serial';
     return;
   }
