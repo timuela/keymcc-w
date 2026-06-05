@@ -8,10 +8,37 @@
 </head>
 <body>
   <main class="card">
-    <h1>WiseEye Key Generator</h1>
-    <input id="sn" placeholder="Enter serial number" />
-    <button id="gen">Generate Key</button>
-    <pre id="result"></pre>
+    <div class="header">
+      <div class="glow-orb"></div>
+      <h1>WiseEye Key Generator</h1>
+    </div>
+    
+    <div class="input-group">
+      <input id="sn" placeholder="Enter Serial Number" autocomplete="off" />
+      <button id="gen">
+        <span class="btn-text">Generate Key</span>
+        <span class="btn-glow"></span>
+      </button>
+    </div>
+
+    <!-- The Result Box (Hidden until success/error) -->
+    <div id="result-container" class="hidden">
+      <pre id="result"></pre>
+    </div>
+
+    <!-- The Terminal Output (Hidden until generation starts) -->
+    <div id="terminal-wrapper" class="hidden">
+      <div class="terminal-header">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+        <span class="terminal-title">wine-server-logs</span>
+      </div>
+      <div id="terminal-body" class="terminal-body">
+        <div id="terminal-content"></div>
+        <div class="cursor"></div>
+      </div>
+    </div>
   </main>
   <script src="main.js"></script>
 </body>

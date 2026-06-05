@@ -1,0 +1,8 @@
+node_modules/
+KeyGeneratorCLI/bin/
+KeyGeneratorCLI/obj/
+
+# Ensure Wine dependencies are explicitly tracked
+!wine-deps/*.dll
+!wine-deps/*.ocx
+!keygen-dist/*
